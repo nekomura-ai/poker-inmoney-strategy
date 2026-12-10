@@ -1,0 +1,464 @@
+[
+  {
+    "w": "mister",
+    "j": "男性の敬称。姓の前では通常 Mr. と表記",
+    "e": "Mister, you left your umbrella on the train.",
+    "t": "すみません、電車に傘をお忘れですよ。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "vacation",
+    "j": "休暇",
+    "e": "I'm taking a vacation in March.",
+    "t": "3月に休暇を取ります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "e-book",
+    "j": "電子書籍",
+    "e": "I downloaded an e-book for the flight.",
+    "t": "機内で読む電子書籍をダウンロードしました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "memo",
+    "j": "社内向けの連絡文・メモ",
+    "e": "Please read the memo about the new parking rules.",
+    "t": "駐車場の新しいルールについての社内連絡を読んでください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "fax",
+    "j": "ファクス・ファクスで送る",
+    "e": "Could you fax the signed form to our office?",
+    "t": "署名済みの用紙を当社のオフィスにファクスで送っていただけますか？",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "o'clock",
+    "j": "ちょうど〜時",
+    "e": "The reception desk closes at five o'clock.",
+    "t": "受付は5時ちょうどに閉まります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "sincerely",
+    "j": "心から。手紙の結びでは「敬具」",
+    "e": "I sincerely apologize for the delay.",
+    "t": "遅れたことを心よりおわび申し上げます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "sometime",
+    "j": "いつか・ある時点に",
+    "e": "Let's meet sometime next week.",
+    "t": "来週のどこかでお会いしましょう。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "goods",
+    "j": "商品・物品",
+    "e": "Damaged goods must be returned within 30 days.",
+    "t": "破損した商品は30日以内に返品してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "downtown",
+    "j": "中心街・中心街へ",
+    "e": "Our new office is downtown, near the station.",
+    "t": "新しいオフィスは中心街の駅の近くにあります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "brochure",
+    "j": "パンフレット",
+    "e": "The brochure shows the room types and prices.",
+    "t": "パンフレットに部屋のタイプと料金が載っています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "noon",
+    "j": "正午",
+    "e": "Please submit the application by noon on Friday.",
+    "t": "金曜の正午までに申請書を提出してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "accountant",
+    "j": "会計担当者・会計士",
+    "e": "Our accountant checks the records at the end of each month.",
+    "t": "当社の会計担当者は毎月末に帳簿を確認します。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "clerk",
+    "j": "店員・事務員",
+    "e": "The clerk showed me where to find the envelopes.",
+    "t": "店員が封筒の売り場を教えてくれました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "lobby",
+    "j": "ロビー・玄関ホール",
+    "e": "I'll meet you in the hotel lobby at eight.",
+    "t": "8時にホテルのロビーでお会いしましょう。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "résumé",
+    "j": "履歴書・職務経歴書",
+    "e": "Please attach your résumé to the application.",
+    "t": "応募書類に履歴書を添付してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "enclose",
+    "j": "同封する",
+    "e": "Please enclose a copy of your receipt with the form.",
+    "t": "用紙と一緒に領収書のコピーを同封してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "applicant",
+    "j": "応募者・申請者",
+    "e": "Each applicant will receive a reply by email.",
+    "t": "応募者全員にメールで返信があります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "technician",
+    "j": "技術者・修理担当者",
+    "e": "A technician will come to repair the printer tomorrow.",
+    "t": "明日、修理担当者がプリンターを直しに来ます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "traveler",
+    "j": "旅行者",
+    "e": "A traveler left a passport at the check-in counter.",
+    "t": "旅行者がチェックインカウンターにパスポートを置き忘れました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "caller",
+    "j": "電話をかけてきた人",
+    "e": "The caller asked to speak to the manager.",
+    "t": "電話の相手は責任者と話したいと言いました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "shipment",
+    "j": "出荷・出荷された荷物",
+    "e": "The shipment arrived two days ahead of schedule.",
+    "t": "荷物は予定より2日早く到着しました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "waiter",
+    "j": "飲食店の男性給仕・ウェイター",
+    "e": "The waiter brought us the bill.",
+    "t": "ウェイターが会計伝票を持ってきてくれました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "rental",
+    "j": "レンタル・賃貸",
+    "e": "The car rental fee includes basic insurance.",
+    "t": "レンタカー料金には基本の保険が含まれています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "warranty",
+    "j": "製品保証",
+    "e": "The warranty covers repairs for one year.",
+    "t": "保証で1年間は修理費用がカバーされます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "cafeteria",
+    "j": "食堂・セルフサービス式の飲食店",
+    "e": "The staff cafeteria serves lunch until two.",
+    "t": "社員食堂では2時まで昼食を出しています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "chef",
+    "j": "料理人・シェフ",
+    "e": "The chef prepared a vegetarian meal for our guest.",
+    "t": "シェフはお客様のためにベジタリアン向けの食事を用意しました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "correctly",
+    "j": "正しく",
+    "e": "Please check that your name is spelled correctly.",
+    "t": "お名前のつづりが正しいか確認してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "lease",
+    "j": "賃貸契約・賃貸する",
+    "e": "Our office lease ends in September.",
+    "t": "オフィスの賃貸契約は9月に終了します。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "bicycle",
+    "j": "自転車",
+    "e": "You can rent a bicycle near the park entrance.",
+    "t": "公園の入り口近くで自転車を借りられます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "preview",
+    "j": "事前に見る・試写・プレビュー",
+    "e": "Click here to preview the report before printing it.",
+    "t": "印刷する前に、ここをクリックしてレポートの表示を確認してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "attendant",
+    "j": "係員・接客係",
+    "e": "The parking attendant directed us to an empty space.",
+    "t": "駐車場の係員が空いている場所に案内してくれました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "manual",
+    "j": "取扱説明書・手動の",
+    "e": "The manual explains how to replace the filter.",
+    "t": "取扱説明書にはフィルターの交換方法が書かれています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "clue",
+    "j": "手がかり",
+    "e": "The date on the receipt gave us a clue.",
+    "t": "領収書の日付が手がかりになりました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "obtain",
+    "j": "入手する・取得する",
+    "e": "You must obtain approval before booking the venue.",
+    "t": "会場を予約する前に承認を得てください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "oval",
+    "j": "楕円形・楕円形の",
+    "e": "The conference room has a large oval table.",
+    "t": "会議室には大きな楕円形のテーブルがあります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "inventory",
+    "j": "在庫・在庫一覧",
+    "e": "We check our inventory every Friday.",
+    "t": "毎週金曜に在庫を確認します。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "outdoor",
+    "j": "屋外の",
+    "e": "The hotel has an outdoor pool.",
+    "t": "そのホテルには屋外プールがあります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "occupation",
+    "j": "職業・占有",
+    "e": "Please enter your occupation on the form.",
+    "t": "用紙に職業を記入してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "contradict",
+    "j": "〜と矛盾する・〜に反論する",
+    "e": "These figures contradict the manager's earlier report.",
+    "t": "この数字は、責任者が先に出した報告と矛盾しています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "cellphone",
+    "j": "携帯電話",
+    "e": "Please turn off your cellphone during the presentation.",
+    "t": "プレゼン中は携帯電話の電源を切ってください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "compact",
+    "j": "小型で場所を取らない・コンパクトな",
+    "e": "We need a compact printer for the reception desk.",
+    "t": "受付に置く小型プリンターが必要です。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "merchandise",
+    "j": "販売用の商品",
+    "e": "The shop sells merchandise from local artists.",
+    "t": "その店では地元の作家が作った商品を販売しています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "receptionist",
+    "j": "受付係",
+    "e": "The receptionist asked me to sign in.",
+    "t": "受付係に来訪者名簿へ記入するよう言われました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "dentist",
+    "j": "歯科医",
+    "e": "I have an appointment with my dentist on Tuesday.",
+    "t": "火曜に歯医者の予約が入っています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "identification",
+    "j": "身分証明書・本人確認",
+    "e": "Please show identification when you collect your badge.",
+    "t": "入館証を受け取るときに身分証明書を提示してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "coupon",
+    "j": "割引券・クーポン",
+    "e": "This coupon is valid until the end of the month.",
+    "t": "このクーポンは月末まで有効です。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "depart",
+    "j": "出発する",
+    "e": "The shuttle will depart from the airport at six.",
+    "t": "シャトルバスは6時に空港を出発します。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "renovation",
+    "j": "改装・改修",
+    "e": "The lobby will be closed for renovation next week.",
+    "t": "来週、ロビーは改装のため閉鎖されます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "precede",
+    "j": "〜に先立つ・〜の前に来る",
+    "e": "A short safety briefing will precede the factory tour.",
+    "t": "工場見学の前に、短い安全説明があります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "replacement",
+    "j": "交換品・後任・交換",
+    "e": "The supplier sent a replacement for the damaged chair.",
+    "t": "業者が破損した椅子の交換品を送ってくれました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "dine",
+    "j": "食事をする",
+    "e": "Guests can dine on the terrace in warm weather.",
+    "t": "暖かい日はテラスでお食事いただけます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "upcoming",
+    "j": "今度の・近日中の",
+    "e": "We need more volunteers for the upcoming conference.",
+    "t": "今度の会議にはボランティアがもっと必要です。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "cabinet",
+    "j": "戸棚・収納棚・内閣",
+    "e": "The spare keys are in the cabinet by the door.",
+    "t": "予備の鍵はドア横の戸棚にあります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "appliance",
+    "j": "電化製品・機器",
+    "e": "Unplug the appliance before cleaning it.",
+    "t": "掃除をする前に、その機器のプラグを抜いてください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "explanatory",
+    "j": "説明のための・解説の",
+    "e": "The report includes an explanatory note about the price increase.",
+    "t": "報告書には値上げについての説明が添えられています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "instructor",
+    "j": "講師・指導員",
+    "e": "The instructor demonstrated how to use the new equipment.",
+    "t": "講師が新しい機器の使い方を実演しました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "keyboard",
+    "j": "キーボード",
+    "e": "I use a separate keyboard when I work on my laptop.",
+    "t": "ノートパソコンで作業するときは外付けキーボードを使います。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "media",
+    "j": "報道機関・メディア",
+    "e": "The company invited local media to the opening ceremony.",
+    "t": "会社は地元メディアを開会式に招待しました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "valid",
+    "j": "有効な・妥当な",
+    "e": "Your ticket is valid for one day only.",
+    "t": "そのチケットは1日限り有効です。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "admission",
+    "j": "入場・入場料・入学許可",
+    "e": "Admission to the museum is free on Sundays.",
+    "t": "その博物館は日曜の入場料が無料です。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "laptop",
+    "j": "ノートパソコン",
+    "e": "Please bring your laptop to the training session.",
+    "t": "研修にはノートパソコンを持参してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "underline",
+    "j": "〜に下線を引く・〜を強調する",
+    "e": "Please underline the correct answer.",
+    "t": "正しい答えに下線を引いてください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "electrical",
+    "j": "電気の・電気に関する",
+    "e": "The building is closed because of an electrical problem.",
+    "t": "電気設備の不具合で建物は閉鎖されています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "attendee",
+    "j": "出席者・参加者",
+    "e": "Each attendee received a copy of the agenda.",
+    "t": "参加者全員に進行表が配られました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "cruise",
+    "j": "船での周遊旅行・クルーズ",
+    "e": "We booked a dinner cruise around the harbor.",
+    "t": "港を巡るディナークルーズを予約しました。",
+    "c": "TOEIC対策"
+  }
+]
