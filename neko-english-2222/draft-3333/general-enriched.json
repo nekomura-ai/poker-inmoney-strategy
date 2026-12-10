@@ -1,0 +1,457 @@
+[
+  {
+    "w": "the",
+    "j": "その・特定のものを示す",
+    "e": "The meeting starts at nine.",
+    "t": "その会議は9時に始まります。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "and",
+    "j": "そして・〜と",
+    "e": "I bought coffee and milk.",
+    "t": "コーヒーと牛乳を買いました。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "of",
+    "j": "〜の",
+    "e": "I'd like a cup of tea.",
+    "t": "紅茶を一杯お願いします。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "to",
+    "j": "〜へ・〜するために",
+    "e": "I'm going to the airport.",
+    "t": "空港へ向かっています。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "in",
+    "j": "〜の中に・〜で",
+    "e": "She lives in Osaka.",
+    "t": "彼女は大阪に住んでいます。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "it",
+    "j": "それ",
+    "e": "It looks delicious.",
+    "t": "おいしそうですね。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "you",
+    "j": "あなた・あなたたち",
+    "e": "Are you ready?",
+    "t": "準備はできていますか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "he",
+    "j": "彼",
+    "e": "He works nearby.",
+    "t": "彼は近くで働いています。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "they",
+    "j": "彼ら・それら",
+    "e": "They arrived early.",
+    "t": "彼らは早く到着しました。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "not",
+    "j": "〜ではない",
+    "e": "I'm not tired.",
+    "t": "疲れていません。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "that",
+    "j": "あの・それ・〜ということ",
+    "e": "That sounds interesting.",
+    "t": "それは面白そうですね。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "we",
+    "j": "私たち",
+    "e": "We can help each other.",
+    "t": "私たちは助け合えます。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "on",
+    "j": "〜の上に・〜曜日に",
+    "e": "The meeting is on Monday.",
+    "t": "会議は月曜日です。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "this",
+    "j": "これ・この",
+    "e": "This is my first visit.",
+    "t": "今回が初めての訪問です。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "i",
+    "j": "私",
+    "e": "I want to learn English.",
+    "t": "英語を学びたいです。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "as",
+    "j": "〜として・〜のように",
+    "e": "She works as a nurse.",
+    "t": "彼女は看護師として働いています。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "at",
+    "j": "〜で・〜時に",
+    "e": "Let's meet at six.",
+    "t": "6時に会いましょう。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "she",
+    "j": "彼女",
+    "e": "She speaks English well.",
+    "t": "彼女は英語を上手に話します。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "but",
+    "j": "しかし",
+    "e": "I'd love to come, but I'm busy.",
+    "t": "行きたいのですが、忙しいです。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "by",
+    "j": "〜までに・〜によって",
+    "e": "Please reply by Friday.",
+    "t": "金曜日までに返信してください。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "will",
+    "j": "〜するつもり・〜だろう",
+    "e": "I will call you later.",
+    "t": "後で電話します。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "or",
+    "j": "または",
+    "e": "Would you like tea or coffee?",
+    "t": "紅茶とコーヒー、どちらがいいですか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "so",
+    "j": "だから・とても",
+    "e": "I was tired, so I went home.",
+    "t": "疲れていたので帰宅しました。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "if",
+    "j": "もし〜なら",
+    "e": "Call me if you need help.",
+    "t": "助けが必要なら電話してください。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "would",
+    "j": "〜したい・〜だろう",
+    "e": "I would like a window seat.",
+    "t": "窓側の席をお願いします。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "cannot",
+    "j": "〜できない",
+    "e": "I cannot attend the meeting.",
+    "t": "会議には出席できません。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "which",
+    "j": "どちら・どの",
+    "e": "Which train should I take?",
+    "t": "どの電車に乗ればいいですか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "who",
+    "j": "誰・〜する人",
+    "e": "Who is in charge?",
+    "t": "責任者は誰ですか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "when",
+    "j": "いつ・〜するとき",
+    "e": "When does the store open?",
+    "t": "店はいつ開きますか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "what",
+    "j": "何",
+    "e": "What do you recommend?",
+    "t": "何がおすすめですか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "up",
+    "j": "上へ",
+    "e": "Please stand up.",
+    "t": "立ってください。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "other",
+    "j": "ほかの",
+    "e": "Do you have any other options?",
+    "t": "ほかに選択肢はありますか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "out",
+    "j": "外へ",
+    "e": "Let's go out for dinner.",
+    "t": "夕食を食べに出かけましょう。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "well",
+    "j": "上手に・よく",
+    "e": "I hope you're doing well.",
+    "t": "お元気でお過ごしのことと思います。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "could",
+    "j": "〜できた・〜していただけますか",
+    "e": "Could you speak more slowly?",
+    "t": "もう少しゆっくり話していただけますか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "than",
+    "j": "〜より",
+    "e": "It's cheaper than I expected.",
+    "t": "予想より安いです。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "then",
+    "j": "それから・そのとき",
+    "e": "Finish this first, then take a break.",
+    "t": "先にこれを終えて、それから休憩してください。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "into",
+    "j": "〜の中へ",
+    "e": "She walked into the room.",
+    "t": "彼女は部屋に入ってきました。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "where",
+    "j": "どこ",
+    "e": "Where is the nearest station?",
+    "t": "最寄り駅はどこですか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "thing",
+    "j": "物・事",
+    "e": "There's one thing I want to ask.",
+    "t": "一つ聞きたいことがあります。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "should",
+    "j": "〜すべき・〜した方がいい",
+    "e": "You should get some rest.",
+    "t": "少し休んだ方がいいです。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "how",
+    "j": "どのように・どれほど",
+    "e": "How did you learn English?",
+    "t": "どうやって英語を学びましたか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "mean",
+    "j": "意味する",
+    "e": "I didn't mean to upset you.",
+    "t": "あなたを怒らせるつもりはありませんでした。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "may",
+    "j": "〜かもしれない・〜してもよい",
+    "e": "The flight may be delayed.",
+    "t": "飛行機が遅れるかもしれません。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "such",
+    "j": "そのような",
+    "e": "I've never seen such a beautiful view.",
+    "t": "こんなに美しい景色は初めてです。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "down",
+    "j": "下へ",
+    "e": "Please sit down.",
+    "t": "座ってください。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "life",
+    "j": "人生・生活",
+    "e": "Travel changed my life.",
+    "t": "旅行が私の人生を変えました。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "lot",
+    "j": "多く・たくさん",
+    "e": "I learned a lot today.",
+    "t": "今日はたくさん学びました。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "great",
+    "j": "素晴らしい",
+    "e": "You did a great job.",
+    "t": "よくできましたね。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "own",
+    "j": "自分自身の・所有する",
+    "e": "I run my own business.",
+    "t": "自分の事業を経営しています。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "talk",
+    "j": "話す",
+    "e": "Can we talk after lunch?",
+    "t": "昼食後に話せますか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "something",
+    "j": "何か",
+    "e": "Would you like something to drink?",
+    "t": "何か飲み物はいかがですか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "another",
+    "j": "もう一つ・別の",
+    "e": "Let's try another approach.",
+    "t": "別の方法を試しましょう。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "off",
+    "j": "離れて・休みで",
+    "e": "I'm off work tomorrow.",
+    "t": "明日は仕事が休みです。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "live",
+    "j": "住む・生きる",
+    "e": "I live near the station.",
+    "t": "駅の近くに住んでいます。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "why",
+    "j": "なぜ",
+    "e": "Why did you choose this hotel?",
+    "t": "なぜこのホテルを選んだのですか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "might",
+    "j": "〜かもしれない",
+    "e": "I might join you later.",
+    "t": "後で合流するかもしれません。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "include",
+    "j": "含む",
+    "e": "Does the price include breakfast?",
+    "t": "料金に朝食は含まれていますか？",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "course",
+    "j": "講座・進路",
+    "e": "I'm taking an English course.",
+    "t": "英語の講座を受けています。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "case",
+    "j": "場合・事例",
+    "e": "In that case, let's leave early.",
+    "t": "その場合は早めに出発しましょう。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "let",
+    "j": "〜させる",
+    "e": "Let me check the schedule.",
+    "t": "予定を確認させてください。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "set",
+    "j": "設定する・一組",
+    "e": "Please set a reminder.",
+    "t": "リマインダーを設定してください。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "follow",
+    "j": "従う・ついていく",
+    "e": "Please follow the instructions.",
+    "t": "指示に従ってください。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "begin",
+    "j": "始める",
+    "e": "The tournament will begin soon.",
+    "t": "大会はまもなく始まります。",
+    "c": "一般重要語彙"
+  },
+  {
+    "w": "state",
+    "j": "述べる・状態・州",
+    "e": "Please state your name clearly.",
+    "t": "名前をはっきり述べてください。",
+    "c": "一般重要語彙"
+  }
+]
