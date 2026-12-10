@@ -1,0 +1,310 @@
+[
+  {
+    "w": "catering",
+    "j": "ケータリング・飲食の手配",
+    "e": "We arranged catering for the morning workshop.",
+    "t": "午前の研修のためにケータリングを手配しました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "comprehension",
+    "j": "理解・理解力",
+    "e": "The course includes exercises to improve reading comprehension.",
+    "t": "この講座には読解力を高める練習が含まれています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "mall",
+    "j": "ショッピングモール",
+    "e": "The new branch will open in the mall next month.",
+    "t": "新店舗は来月、ショッピングモールに開店します。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "medication",
+    "j": "薬・医薬品",
+    "e": "She packed her medication in her carry-on bag.",
+    "t": "彼女は薬を機内持ち込みバッグに入れました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "renew",
+    "j": "更新する",
+    "e": "Please renew your membership before it expires.",
+    "t": "有効期限が切れる前に会員資格を更新してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "tenant",
+    "j": "借主・テナント",
+    "e": "The new tenant will move in on Monday.",
+    "t": "新しい借主は月曜日に入居します。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "sandwich",
+    "j": "サンドイッチ",
+    "e": "I ordered a sandwich before boarding the train.",
+    "t": "電車に乗る前にサンドイッチを注文しました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "mini",
+    "j": "小型の・ミニサイズの",
+    "e": "Each guest room has a mini fridge.",
+    "t": "すべての客室に小型冷蔵庫があります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "fitness",
+    "j": "体力・健康づくり",
+    "e": "Hotel guests can use the fitness center for free.",
+    "t": "宿泊客はフィットネスセンターを無料で利用できます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "inconvenience",
+    "j": "不便・迷惑",
+    "e": "We apologize for the inconvenience caused by the delay.",
+    "t": "遅延によりご不便をおかけして申し訳ございません。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "banquet",
+    "j": "宴会・晩餐会",
+    "e": "The awards banquet will be held in the main hall.",
+    "t": "表彰式を兼ねた宴会はメインホールで開かれます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "unreal",
+    "j": "非現実的な・まるで現実ではないような",
+    "e": "It felt unreal to see our small project win a national award.",
+    "t": "私たちの小さな企画が全国規模の賞を取るなんて、現実とは思えませんでした。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "distractor",
+    "j": "注意をそらすもの・選択問題の誤答選択肢",
+    "e": "One distractor uses a word you heard in the recording.",
+    "t": "誤答の選択肢の一つには、音声で聞こえた単語が使われています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "expire",
+    "j": "有効期限が切れる",
+    "e": "These coupons expire at the end of the month.",
+    "t": "このクーポンは月末に有効期限が切れます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "photocopy",
+    "j": "コピー・コピーする",
+    "e": "Please bring a photocopy of the signed agreement.",
+    "t": "署名済みの契約書のコピーをお持ちください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "renovate",
+    "j": "改装する",
+    "e": "The owners plan to renovate the lobby this summer.",
+    "t": "オーナーは今年の夏にロビーを改装する予定です。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "donation",
+    "j": "寄付・寄付金",
+    "e": "The museum received a donation from a local business.",
+    "t": "美術館は地元企業から寄付を受けました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "shortly",
+    "j": "まもなく・ほどなく",
+    "e": "The meeting will begin shortly.",
+    "t": "会議はまもなく始まります。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "warehouse",
+    "j": "倉庫",
+    "e": "The order was shipped directly from the warehouse.",
+    "t": "注文品は倉庫から直接発送されました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "copier",
+    "j": "コピー機",
+    "e": "The copier on the second floor is out of paper.",
+    "t": "2階のコピー機は用紙切れです。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "provider",
+    "j": "提供会社・提供者",
+    "e": "We switched to a new internet provider last month.",
+    "t": "先月、新しいインターネット事業者に切り替えました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "beverage",
+    "j": "飲み物・飲料",
+    "e": "Each ticket includes one beverage.",
+    "t": "各チケットには飲み物1杯が含まれています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "inspection",
+    "j": "検査・点検",
+    "e": "The elevator passed its annual inspection.",
+    "t": "エレベーターは年次点検に合格しました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "recipient",
+    "j": "受取人・受領者",
+    "e": "Please confirm the recipient's address before sending the package.",
+    "t": "荷物を発送する前に、受取人の住所を確認してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "aisle",
+    "j": "通路",
+    "e": "Could I have an aisle seat, please?",
+    "t": "通路側の席をお願いできますか？",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "inspect",
+    "j": "検査する・点検する",
+    "e": "A technician will inspect the equipment before we use it.",
+    "t": "使用前に技術者が機器を点検します。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "mechanic",
+    "j": "整備士",
+    "e": "The mechanic found a leak in the engine.",
+    "t": "整備士はエンジンに漏れがあることを見つけました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "soccer",
+    "j": "サッカー",
+    "e": "The company is sponsoring a youth soccer tournament.",
+    "t": "その会社は青少年向けのサッカー大会に協賛しています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "rewrite",
+    "j": "書き直す",
+    "e": "Could you rewrite the instructions in simpler language?",
+    "t": "説明書をもっと分かりやすい言葉で書き直していただけますか？",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "architect",
+    "j": "建築家・建築設計者",
+    "e": "The architect showed us plans for the new library.",
+    "t": "建築家が新しい図書館の設計図を見せてくれました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "convenience",
+    "j": "便利さ・都合",
+    "e": "You can pick up the keys at your convenience.",
+    "t": "ご都合のよいときに鍵をお受け取りいただけます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "eligible",
+    "j": "資格がある・対象となる",
+    "e": "Employees who work full-time are eligible for this benefit.",
+    "t": "この福利厚生はフルタイム勤務の従業員が対象です。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "indoor",
+    "j": "屋内の",
+    "e": "The market was moved to an indoor venue because of the rain.",
+    "t": "雨のため、マーケットは屋内会場に移りました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "baggage",
+    "j": "手荷物",
+    "e": "You can collect your baggage on the ground floor.",
+    "t": "手荷物は建物の1階で受け取れます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "dial",
+    "j": "番号を押す・ダイヤルする",
+    "e": "To reach reception, dial zero.",
+    "t": "受付につなぐには、0を押してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "container",
+    "j": "容器・輸送用コンテナ",
+    "e": "Store the leftovers in an airtight container.",
+    "t": "残った料理は密閉容器に入れて保存してください。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "lab",
+    "j": "研究室・実験室",
+    "e": "The lab will email the test results tomorrow.",
+    "t": "検査機関から明日、結果がメールで届きます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "submission",
+    "j": "提出・提出物",
+    "e": "The submission deadline is Friday at noon.",
+    "t": "提出期限は金曜の正午です。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "bulletin",
+    "j": "掲示・お知らせ・会報",
+    "e": "The latest bulletin lists changes to the bus routes.",
+    "t": "最新のお知らせにバス路線の変更が載っています。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "certificate",
+    "j": "証明書・修了証",
+    "e": "You'll receive a certificate after completing the course.",
+    "t": "講座を修了すると修了証がもらえます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "gym",
+    "j": "ジム・体育館",
+    "e": "Hotel guests can use the gym from six in the morning.",
+    "t": "宿泊客は朝6時からジムを利用できます。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "highway",
+    "j": "幹線道路・高速道路",
+    "e": "We took the highway to get to the airport faster.",
+    "t": "空港へ早く着くために高速道路を使いました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "respondent",
+    "j": "アンケートなどの回答者",
+    "e": "Each respondent rated the service on a five-point scale.",
+    "t": "各回答者はサービスを5段階で評価しました。",
+    "c": "TOEIC対策"
+  },
+  {
+    "w": "jewelry",
+    "j": "宝飾品・アクセサリー",
+    "e": "Please remove any jewelry before using the machine.",
+    "t": "機械を使う前に、アクセサリーをすべて外してください。",
+    "c": "TOEIC対策"
+  }
+]
